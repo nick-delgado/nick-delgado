@@ -6,5 +6,6 @@
       |____|   |__|___|  /__|_ \\___  >__|  |__|___|  /\___  /  \____|__  /__|\___  >__|_ \
                        \/     \/    \/              \//_____/           \/        \/     \/
 
-### :: Full Stack Software Engineer :: DevOps :: Systems Administrator :: Network Engineer ::
+### :: full-stack-engineer :: command-line-enthusiast :: systems-wrangler :: ai-whisperer ::
 
+Tinkerer by nature. Technologist by trade.
